@@ -1,5 +1,5 @@
 {
-  "version": 49,
+  "version": 50,
   "lastYear": "2027",
   "entries": [
     {
@@ -1244,6 +1244,12 @@
       "year": "2001",
       "series": "",
       "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/Corvette_Stingray_BlkFlms.JPG"
+    },
+    {
+      "name": "Corvette Stingray",
+      "year": "2027",
+      "series": "Trophy Case",
+      "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/Image_Not_Available.jpg"
     },
     {
       "name": "Corvette Stingray III",
