@@ -1,5 +1,5 @@
 {
-  "version": 51,
+  "version": 52,
   "lastYear": "2027",
   "entries": [
     {
@@ -24,6 +24,12 @@
       "name": "'16 Camaro SS",
       "year": "2026",
       "series": "HW Torque",
+      "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/Image_Not_Available.jpg"
+    },
+    {
+      "name": "'16 Mercedes-AMG GT3",
+      "year": "2027",
+      "series": "Nightspeed",
       "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/Image_Not_Available.jpg"
     },
     {
@@ -690,6 +696,12 @@
       "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/BMW_Mini_Cooper_2001.jpg"
     },
     {
+      "name": "2018 Honda Civic Type R",
+      "year": "2027",
+      "series": "Then and Now",
+      "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/Image_Not_Available.jpg"
+    },
+    {
       "name": "2019 Audi TT Safari",
       "year": "2026",
       "series": "HW Dirt",
@@ -846,6 +858,12 @@
       "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/Image_Not_Available.jpg"
     },
     {
+      "name": "Armored Batmobile",
+      "year": "2027",
+      "series": "Batman",
+      "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/ArmoredBatmobile.jpg"
+    },
+    {
       "name": "Armored Car",
       "year": "2001",
       "series": "",
@@ -887,6 +905,12 @@
       "series": ""
     },
     {
+      "name": "Atlassian Williams F1 Team",
+      "year": "2027",
+      "series": "Formula 1",
+      "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/Image_Not_Available.jpg"
+    },
+    {
       "name": "ATV",
       "year": "2005",
       "series": "",
@@ -903,6 +927,12 @@
       "year": "2004",
       "series": "",
       "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/Audacious.jpg"
+    },
+    {
+      "name": "Audi 90 quattro",
+      "year": "2027",
+      "series": "HW Sketch Mode",
+      "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/Image_Not_Available.jpg"
     },
     {
       "name": "Audi Avus",
@@ -954,6 +984,12 @@
       "name": "Batmobile",
       "year": "2027",
       "series": "Batman",
+      "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/Image_Not_Available.jpg"
+    },
+    {
+      "name": "Beat All",
+      "year": "2027",
+      "series": "Street Beasts",
       "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/Image_Not_Available.jpg"
     },
     {
@@ -1208,6 +1244,12 @@
       "name": "Click Shift",
       "year": "2026",
       "series": "",
+      "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/Image_Not_Available.jpg"
+    },
+    {
+      "name": "Cloak and Dagger",
+      "year": "2027",
+      "series": "Hot Wheels Let's Race",
       "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/Image_Not_Available.jpg"
     },
     {
@@ -1507,6 +1549,12 @@
       "name": "Draguar",
       "year": "2027",
       "series": "Drag Racers",
+      "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/Image_Not_Available.jpg"
+    },
+    {
+      "name": "Drift'n Break",
+      "year": "2027",
+      "series": "Nightspeed",
       "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/Image_Not_Available.jpg"
     },
     {
@@ -1898,6 +1946,12 @@
       "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/Image_Not_Available.jpg"
     },
     {
+      "name": "Glory Chaser",
+      "year": "2027",
+      "series": "Best in Class",
+      "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/Image_Not_Available.jpg"
+    },
+    {
       "name": "GM Lean Machine",
       "year": "1999",
       "series": "",
@@ -1932,6 +1986,12 @@
       "year": "1993",
       "series": "",
       "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/Good_Humor_Truck_LimeGrn.JPG"
+    },
+    {
+      "name": "Gotta Go",
+      "year": "2027",
+      "series": "Rod Squad",
+      "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/Image_Not_Available.jpg"
     },
     {
       "name": "Grave Rave Wagon",
@@ -2015,6 +2075,12 @@
       "name": "High-Tail Chaser",
       "year": "2027",
       "series": "Mid-Engines",
+      "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/Image_Not_Available.jpg"
+    },
+    {
+      "name": "Hiway Hauler 3.0",
+      "year": "2027",
+      "series": "HW Heavyweights",
       "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/Image_Not_Available.jpg"
     },
     {
@@ -2255,6 +2321,12 @@
       "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/DSCF7595.jpg"
     },
     {
+      "name": "La Liebre",
+      "year": "2027",
+      "series": "Trophy Case",
+      "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/Image_Not_Available.jpg"
+    },
+    {
       "name": "La Troca",
       "year": "2001",
       "series": "",
@@ -2324,6 +2396,12 @@
       "name": "Lincoln Continental 1964",
       "year": "2004",
       "series": ""
+    },
+    {
+      "name": "Lolux",
+      "year": "2027",
+      "series": "HW Hall of Famers",
+      "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/Image_Not_Available.jpg"
     },
     {
       "name": "Lotus Elise 340R",
@@ -2490,6 +2568,12 @@
       "year": "2001",
       "series": "",
       "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/Minitruck.jpg"
+    },
+    {
+      "name": "Mitsubishi Pajero Evolution",
+      "year": "2027",
+      "series": "HW Dirt",
+      "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/Image_Not_Available.jpg"
     },
     {
       "name": "Mo' Scoot",
@@ -2876,6 +2960,12 @@
       "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/Image_Not_Available.jpg"
     },
     {
+      "name": "Porsche 908-3",
+      "year": "2027",
+      "series": "Throwback Cruisers",
+      "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/Image_Not_Available.jpg"
+    },
+    {
       "name": "Porsche 911",
       "year": "2001",
       "series": "",
@@ -2968,6 +3058,12 @@
       "name": "Project Twin Mill",
       "year": "2026",
       "series": "Cool Classics",
+      "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/Image_Not_Available.jpg"
+    },
+    {
+      "name": "Project Twin Mill",
+      "year": "2027",
+      "series": "HW Future Past",
       "img": "https://hotwheels.fandom.com/wiki/Special:FilePath/Image_Not_Available.jpg"
     },
     {
